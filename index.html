@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factorio Clone</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+        <div id="ui-layer">
+            <div id="toolbar">
+                <div id="toolbar-items"></div>
+            </div>
+            <div id="inventory-panel" class="panel hidden">
+                <div class="panel-header">
+                    <span>Inventory</span>
+                    <button class="close-btn">&times;</button>
+                </div>
+                <div id="inventory-grid"></div>
+                <div id="crafting-section">
+                    <h3>Hand Crafting</h3>
+                    <div id="crafting-grid"></div>
+                </div>
+            </div>
+            <div id="research-panel" class="panel hidden">
+                <div class="panel-header">
+                    <span>Research</span>
+                    <button class="close-btn">&times;</button>
+                </div>
+                <div id="tech-tree"></div>
+            </div>
+            <div id="entity-panel" class="panel hidden">
+                <div class="panel-header">
+                    <span id="entity-title">Entity</span>
+                    <button class="close-btn">&times;</button>
+                </div>
+                <div id="entity-content"></div>
+            </div>
+            <div id="minimap"></div>
+            <div id="status-bar">
+                <span id="fps-counter">FPS: 0</span>
+                <span id="ups-counter">UPS: 0</span>
+                <span id="position-display">0, 0</span>
+                <span id="power-display">Power: 0/0 MW</span>
+                <span id="pollution-display">Pollution: 0</span>
+            </div>
+            <div id="alerts-container"></div>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
